@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LETTER</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- PASSWORD SCREEN -->
+    <section id="lockScreen" class="card">
+        <div class="emoji">💌 🔒</div>
+        <h3>Unlock your special gift</h3>
+        <p>Enter 4-digit code</p>
+
+        <div class="password-box" id="passwordBox"></div>
+        <p id="error"></p>
+
+        <div class="keypad">
+            <button onclick="press(1)">1</button>
+            <button onclick="press(2)">2</button>
+            <button onclick="press(3)">3</button>
+            <button onclick="press(4)">4</button>
+            <button onclick="press(5)">5</button>
+            <button onclick="press(6)">6</button>
+            <button onclick="press(7)">7</button>
+            <button onclick="press(8)">8</button>
+            <button onclick="press(9)">9</button>
+            <button onclick="clearPass()">⌫</button>
+            <button onclick="press(0)">0</button>
+        </div>
+    </section>
+
+    <!-- HOME SCREEN -->
+    <section id="homeScreen" class="card hidden">
+
+        <h2>HI LOVE</h2>
+        <p class="subtitle">A little surprise made just for you ♡</p>
+
+        <div class="menu">
+
+            <button class="menu-item" onclick="showSection('message')">
+                <span>💌</span>
+                <div>
+                    <h4>Message</h4>
+                    <small>Open letter</small>
+                </div>
+                <b>➜</b>
+            </button>
+
+            <button class="menu-item" onclick="showSection('gallery')">
+                <span>📸</span>
+                <div>
+                    <h4>Gallery</h4>
+                    <small>Precious memories</small>
+                </div>
+                <b>➜</b>
+            </button>
+
+        </div>
+
+        <p class="footer">Made with love</p>
+    </section>
+
+    <!-- MESSAGE SECTION -->
+    <section id="message" class="card hidden">
+        <h2>💌 A Special Message</h2>
+
+        <p class="letter">
+            hi love Merry Christmas, sana maging masaya ka sa araw na to and kahit di tayo mag kasama ngayon nandito parin ako para sayo love nagpapasalamat po ako dahil napaka swerte ko sayo and tinatanggap mo parin ako kahit na hindi tayo minsan mag kasundo, alam mo love ikaw lang yung babaeng tanggap ako ket ganto ako like im a poor kid and ang kaya ko lang bigay yung pagmamahal ko sayo e sa tuwing tayo mag kasama sumasaya araw ko e kasi nakikita kita, sana love hanggang dulo na tayo and sorry sa mga naiisip kong negative dun lang kasi tayo nag aaway pag nag iisip ako ng bagay bagay na di dapat pag isipan kahit ganto ako love nakakaramdam din naman ako, ang gusto ko lang mangyare masaya tayo palagi then mag mahalan, and mag ingat ka palagi love ko ah iloveyou kahit na wala ako sa tabi mo hinding hindi kita iiwan love promise ko yan sayo, sorry kung wala akong maibigay sayo na mga magagandang bagay pero babawi love pag nag ka meron ako, alam mo love nahihiya narin ako minsan pag ikaw nag treat sakin e di ko nalang sinasabi kasi nahihiya ako pero love mahal na mahal kita hihintayin kita na love na sagutin mo ko balang araw na ready kana, okay lang ako mapagod basta ikaw ligtas ka palagi yung pagod ko nawawala yan pag nakakasama kita napapagaan yung sarili ko, napaka sweet mong taong ket tinatarayan moko hehe sorry kung seloso ko ah ang wish ko love sana okay tayo palagi then magmahalan tayo, thank you sayo dahil ang laki ng pinagbago ko di tulad dati na inaano kita pero ngayon na realize ko di dapat gawin yun kasi nakakasakit para sayo pero mas na ano na mahalin ka nalang ng lubusan kesa saktan kasi ayaw ko na ulit masakit ng tao, MAHAL NA MAHAL KITA ROHAN at may wish pako love sana bumalik na tayo sa pag uusap sa messenger if okay lang sayo pag hindi naman okay lang me nalang mag adjust para po hindi ka masyado ma istorbo nandito lang ako para sayo love ako yung top 1 supporter mo iloveyou my love sana hindi ka mawalan ng pagmamahal mo sakin yun lang naman love iloveyousomuch mwa.
+        </p>
+
+        <button class="back" onclick="goHome()">← Back</button>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="card hidden">
+        <h2>📸 Our Memories</h2>
+        <p>Every picture tells a story ❤️</p>
+
+        <div class="photos">
+            <img src="images/photo1.jpg" alt="Photo 1">
+            <img src="images/photo2.jpg" alt="Photo 2">
+            <img src="images/photo3.jpg" alt="Photo 3">
+            <img src="images/photo4.jpg" alt="Photo 4">
+        </div>
+
+
+        <button class="back" onclick="goHome()">← Back</button>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
